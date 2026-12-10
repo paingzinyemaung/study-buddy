@@ -31,3 +31,15 @@ A mobile-first AI English learning app for Burmese speakers. Practice conversati
 ## About
 
 Built as a practice project to get back into React and TypeScript.
+
+## License
+
+Released under the [MIT License](LICENSE).
+
+## Author
+
+Paing Zin Ye Maung
+
+---
+
+⭐ Feel free to star this repository if you found it useful!
